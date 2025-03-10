@@ -1,5 +1,5 @@
 # Management
-Our team adopted an agile development model with fortnightly sprints and fortnightly scrum master rotations so that everyone understands and experiences the scrum process and its meaning. The detailed development process can be seen in Projects—Scrum Management.
+Our team adopted an agile development model with fortnightly sprints and fortnightly scrum master rotations so that everyone understands and experiences the scrum process and its meaning. The detailed development process can be seen in [Projects—Scrum Management](https://github.com/orgs/DeepWork2025/projects/2).
 
 # Team Members
 ## Roles
